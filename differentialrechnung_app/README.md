@@ -1,10 +1,13 @@
-# Differenzialrechnung – Grundlagen
+# Differentialrechnung
 
-Eine kleine Streamlit-App zum Eingeben und Visualisieren von Funktionen.
+Eine interaktive Streamlit-App mit zwei Seiten:
 
-Der Graph laesst sich mit dem Mausrad zoomen und durch Ziehen verschieben. Nach
-jeder Aenderung des sichtbaren x-Bereichs wird die Kurve neu abgetastet und die
-y-Achse passend skaliert.
+- **Taylor-Entwicklung:** Funktion, Entwicklungspunkt und Ordnung wählen und
+  das Taylorpolynom direkt mit der Funktion vergleichen.
+- **Newton-Verfahren:** Startwert wählen, die Newton-Schritte einzeln
+  ausführen und die Folge der Näherungen beobachten.
+
+Die Diagramme lassen sich mit dem Mausrad zoomen und durch Ziehen verschieben.
 
 ## Starten (Windows / PowerShell)
 
